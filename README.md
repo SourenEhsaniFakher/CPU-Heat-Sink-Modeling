@@ -30,6 +30,6 @@ Use MATLAB with the Global Optimization Toolbox for the genetic algorithm (`ga`)
 
 ## Scope and limitations
 
-The script implements a simplified engineering heat-transfer model rather than a full three-dimensional computational fluid dynamics (CFD) analysis. Predictions depend on thermal properties, geometry, convection assumptions and numerical convergence. The original MATLAB code was inspected but not re-run for this documentation update.
+The script implements a simplified engineering heat-transfer model rather than a full three-dimensional computational fluid dynamics (CFD) analysis. Predictions depend on thermal properties, geometry, convection assumptions and numerical convergence.
 
 **Tools:** MATLAB · Finite Difference Method · Genetic Algorithms · Heat Transfer · Thermal Management
