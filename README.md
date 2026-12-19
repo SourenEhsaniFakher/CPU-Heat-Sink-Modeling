@@ -28,8 +28,8 @@ Use MATLAB with the Global Optimization Toolbox for the genetic algorithm (`ga`)
 - Calculated outlet air temperature and total heat-transfer rate (W).
 - Optimization calculations for fin geometry and airflow.
 
-## Scope and limitations
+## Model scope
 
-The script implements a simplified engineering heat-transfer model rather than a full three-dimensional computational fluid dynamics (CFD) analysis. Predictions depend on thermal properties, geometry, convection assumptions and numerical convergence.
+A 2D numerical model for thermal design and optimization, with convection represented through boundary conditions. Predictions depend on geometry, thermal properties and numerical convergence.
 
 **Tools:** MATLAB · Finite Difference Method · Genetic Algorithms · Heat Transfer · Thermal Management
