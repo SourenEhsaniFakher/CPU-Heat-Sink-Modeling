@@ -1,11 +1,35 @@
-### CPU-Heat-Sink-Modeling
+# CPU Heat Sink Modeling and Optimization
 
-**Description:**
-Developed a MATLAB-based numerical model to simulate the 2D temperature distribution and calculate heat transfer rates in a CPU heat sink. The project focused on solving thermal equations using numerical methods and optimizing fin geometry and fan operation for maximum cooling efficiency.
+**Numerical heat transfer | MATLAB | Finite difference method**
 
-**Key Highlights:**
-* **Numerical Analysis:** Programmed both Explicit and Implicit Finite Difference Methods (FDM) from scratch to solve 2D heat conduction equations across the heat sink grid.
-* **Genetic Algorithm Optimization:** Utilized MATLAB's Genetic Algorithm (`ga`) to optimize critical parameters, including fin thickness, fin spacing, and cooling air velocity, effectively maximizing the heat transfer-to-power consumption ratio.
-* **Thermal Visualization:** Generated detailed 2D surface (`surf`) and contour plots to visualize temperature gradients and the cooling air temperature profile along the heat sink.
+A MATLAB-based academic project modeling the two-dimensional temperature field of a CPU heat sink, estimating heat removal and investigating the trade-off between cooling performance and fan power consumption.
 
-**Tools & Technologies:** MATLAB, Finite Difference Method (FDM), Genetic Algorithm (GA), Heat Transfer, Thermal Management
+## Computational approach
+
+- Finite-difference discretization of two-dimensional heat conduction using the original explicit and implicit formulations.
+- Convective heat exchange with ambient and cooling air, including an estimated air temperature profile along the heat sink.
+- Iterative convergence checks for nodal temperatures and cooling-air outlet temperature.
+- Genetic algorithm (GA) design optimization for fin thickness, fin spacing and air velocity, targeting heat transfer relative to power consumption.
+
+## Repository contents
+
+| File | Purpose |
+| --- | --- |
+| [Code.m](Code.m) | Original MATLAB implementation, numerical calculations, optimization and plotting. |
+
+## Getting started
+
+Use MATLAB with the Global Optimization Toolbox for the genetic algorithm (`ga`). Download `Code.m`, open it in MATLAB, inspect the input geometry and thermal parameters, and run the relevant script sections in order using the MATLAB Editor.
+
+## Expected outputs
+
+- Temperature distribution shown as surface and contour plots.
+- Cooling-air temperature profile along the heat sink.
+- Calculated outlet air temperature and total heat-transfer rate (W).
+- Optimization calculations for fin geometry and airflow.
+
+## Scope and limitations
+
+The script implements a simplified engineering heat-transfer model rather than a full three-dimensional computational fluid dynamics (CFD) analysis. Predictions depend on thermal properties, geometry, convection assumptions and numerical convergence. The original MATLAB code was inspected but not re-run for this documentation update.
+
+**Tools:** MATLAB · Finite Difference Method · Genetic Algorithms · Heat Transfer · Thermal Management
